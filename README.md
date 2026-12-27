@@ -31,4 +31,4 @@ foreach ($release in $releases)
 
 [Google Search Console](https://search.google.com/search-console) · [Bing Webmaster Tools](https://www.bing.com/webmasters/) · [Sitemap](https://ctrldel.boha.be/sitemap.xml)
 
-Gebruik voor de verificatie alleen de website https://ctrldel.boha.be/ en het bijbehorende beheerdersaccount. Externe bezoekersmeting staat uit.
+Gebruik voor de verificatie alleen de website https://ctrldel.boha.be/ en het bijbehorende beheerdersaccount. Google Analytics wordt alleen na toestemming op de website geladen. Laat verbeterde meting uit. installer_click telt een klik en geen bevestigde installatie.

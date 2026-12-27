@@ -165,3 +165,50 @@ code
     .hero .links .btn {width: 100%}
     .langs a {padding: 7px 9px}
 }
+
+.stats-settings
+{
+    font: inherit;
+    color: var(--mint);
+    background: transparent;
+    border: 0;
+    padding: 0;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+    cursor: pointer;
+}
+
+.stats
+{
+    position: fixed;
+    z-index: 4;
+    bottom: 16px;
+    right: 4%;
+    width: min(390px, 92%);
+    max-height: 65vh;
+    overflow: auto;
+    border: 1px solid #40665f;
+    background: #101e22;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 12px 45px #0008;
+    font-size: 15px;
+}
+
+.stats strong {font-size: 18px}
+.stats p {margin: 8px 0 14px}
+.stats button
+{
+    background: #173833;
+    border: 1px solid #659d90;
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+    width: 48%;
+    padding: 9px 0;
+    border-radius: 9px;
+}
+
+.stats button + button {margin-left: 4%}
+.stats button:hover {color: var(--mint)}
+body:has(.stats:not([hidden])) {padding-bottom: min(65vh, 330px)}
