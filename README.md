@@ -11,35 +11,12 @@ This repository serves the bilingual GitHub Pages site and public Windows releas
 - Werk [download.html](download.html) en [download-en.html](download-en.html) samen bij. Pas ook de JSON-LD, de links naar de versie en het controlebestand aan. Voeg bovenaan de tijdlijn een artikel toe met de wijzigingen. Gebruik een vaste versie zodat de getoonde hash bij de download blijft horen.
 - Controleer de downloads, beperkingen bij de bronnen en de privacyteksten na publicatie. Bewaar geen toegangssleutels in deze publieke repository.
 
-## Metingen
-
-Bekijk de teller per GitHub-release in PowerShell. Dit telt bestandsdownloads, geen unieke bezoekers, installaties of appgebruik. Alleen de beheerder die deze opdracht uitvoert maakt hier een API-verbinding.
-
-```powershell
-$releases = Invoke-RestMethod 'https://api.github.com/repos/boha-projects/CTRL-DEL-Public/releases?per_page=100'
-foreach ($release in $releases)
-{
-    foreach ($asset in $release.assets)
-    {
-        if ($asset.name -eq 'CTRL-DEL-Setup.exe')
-        {
-            [PSCustomObject]@{ Version = $release.tag_name; Downloads = $asset.download_count }
-        }
-    }
-}
-```
-
-[Google Search Console](https://search.google.com/search-console) · [Bing Webmaster Tools](https://www.bing.com/webmasters/) · [Sitemap](https://ctrldel.boha.be/sitemap.xml)
-
-Gebruik voor de verificatie alleen de website https://ctrldel.boha.be/ en het bijbehorende beheerdersaccount. Google Analytics wordt alleen na toestemming op de website geladen. Laat verbeterde meting uit. installer_click telt een klik en geen bevestigde installatie.
-
 ## Gidsen onderhouden
 
 [Gidsen](https://ctrldel.boha.be/gidsen.html) · [Guides](https://ctrldel.boha.be/guides.html) · [Vertrouwen](https://ctrldel.boha.be/vertrouwen.html) · [Trust centre](https://ctrldel.boha.be/trust.html)
 
 Bij een gewijzigde verwijderroute controleer je de officiële bron, beide taalversies, voorwaarden en termijnen. Werk de zichtbare controledatum en dateModified bij. Houd de dienstnaam en alternatieve zoektermen in beide indexen gelijk. Geef diensten met onzekere stappen geen verzonnen bevestigingstermijn. De pagina’s in de gidsenbibliotheek laden geen Google Analytics. Bij nieuwe inhoud werk je ook [llms.txt](llms.txt) en [sitemap.xml](sitemap.xml) bij. Wijzig lastmod alleen voor inhoudelijke updates.
 
-De downloadpagina toont een gedateerde stand van GitHub. De bezoeker kan actuele gegevens opvragen. De teller telt gepubliceerde assets met exact de naam CTRL-DEL-Setup.exe inclusief pre-releases. Bij het verwijderen of vervangen van een asset kan de teller dalen. Noteer bij een release de oude stand voor je een bestand vervangt. Installeer geen telcode in de app.
 
 ### IndexNow na een publicatie
 
