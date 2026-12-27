@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Email, browser and breach data sources | CTRL + DEL</title>
-  <meta name="description" content="See what CTRL + DEL reads from each mailbox, browser and public directory, which sources are restricted and what’s planned.">
+  <title>Connect Outlook, Gmail and browsers | CTRL + DEL</title>
+  <meta name="description" content="See how CTRL + DEL uses Outlook, Hotmail, Gmail and Edge, what stays on your PC and which integrations are planned for Chrome and Firefox.">
   <meta name="referrer" content="same-origin">
   <link rel="canonical" href="https://ctrldel.boha.be/sources.html">
   <link rel="icon" href="favicon.svg">
@@ -12,8 +12,8 @@
 <link rel="alternate" hreflang="nl" href="https://ctrldel.boha.be/koppelingen.html">
   <link rel="alternate" hreflang="en" href="https://ctrldel.boha.be/sources.html">
   <link rel="alternate" hreflang="x-default" href="https://ctrldel.boha.be/koppelingen.html">
-  <meta property="og:title" content="Email, browser and breach data sources | CTRL + DEL">
-  <meta property="og:description" content="See what CTRL + DEL reads from each mailbox, browser and public directory, which sources are restricted and what’s planned.">
+  <meta property="og:title" content="Connect Outlook, Gmail and browsers | CTRL + DEL">
+  <meta property="og:description" content="See how CTRL + DEL uses Outlook, Hotmail, Gmail and Edge, what stays on your PC and which integrations are planned for Chrome and Firefox.">
   <meta property="og:url" content="https://ctrldel.boha.be/sources.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CTRL + DEL">
@@ -21,7 +21,7 @@
   <meta property="og:locale:alternate" content="nl_BE">
   <meta property="og:image" content="https://ctrldel.boha.be/CtrlDel.webp">
   <meta name="twitter:card" content="summary">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://ctrldel.boha.be/sources.html", "name": "Email, browser and breach data sources | CTRL + DEL", "description": "See what CTRL + DEL reads from each mailbox, browser and public directory, which sources are restricted and what’s planned.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "url": "https://ctrldel.boha.be/", "name": "CTRL + DEL", "publisher": {"@type": "Organization", "name": "BOHA Studio"}}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://ctrldel.boha.be/sources.html", "name": "Connect Outlook, Gmail and browsers | CTRL + DEL", "description": "See how CTRL + DEL uses Outlook, Hotmail, Gmail and Edge, what stays on your PC and which integrations are planned for Chrome and Firefox.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "url": "https://ctrldel.boha.be/", "name": "CTRL + DEL", "publisher": {"@type": "Organization", "name": "BOHA Studio"}}}</script>
   <script src="language.js?v=3"></script>
   <script defer src="stats.js?v=3"></script>
 </head>
@@ -43,33 +43,40 @@
   <div class="hero">
     <div>
       <small>Features / Sources and services</small>
-      <h1>What does the app read<br><span>and where?</span></h1>
-      <p>You choose what the app can read. Analysis and results stay on your PC.</p>
-      <div class="links"><a href="#nu">Beta sources ↓</a><a href="#lijsten">Public lists ↓</a><a href="#later">Our plans ↓</a></div>
+      <h1>Which sources<br><span>can I connect?</span></h1>
+      <p>You choose where CTRL + DEL looks for old accounts. It fetches data from your provider and analyses it on your PC. BOHA Studio never receives, shares or sells your scan results.</p>
+      <div class="links"><a href="#nu">Available sources ↓</a><a href="#kluis">Local storage ↓</a><a href="#lijsten">Breaches and security ↓</a><a href="#later">Planned integrations ↓</a></div>
     </div>
   </div>
   <section id="nu">
     <small>Windows beta</small>
-    <h2>Your own sources</h2>
-    <p>Online mail scans start in your inbox. The Edge extension is not yet publicly available.</p>
+    <h2>Mailboxes, files and browsers</h2>
+    <p>A welcome email asking you to confirm an account is a stronger clue than a newsletter. CTRL + DEL also looks for security alerts and account closure confirmations. You decide whether you still use the account.</p>
     <div class="sources">
-      <article><h3>Microsoft</h3><div><strong>Outlook.com, Hotmail and Microsoft 365</strong>
-        <p>The app reads sender, recipient, date, subject and message text within your chosen scope.</p>
-        <p>Your organisation controls consent for work and school accounts.</p></div></article>
-      <article><h3>Google</h3><div><strong>Gmail · Read-only access</strong><p>Test access may be required. The app reads headers and labels. It can analyse message text locally only with extended read access.</p><a href="privacy-en.html#gmail">Gmail permissions and removal →</a></div></article>
-      <article><h3>Microsoft Edge</h3><div><strong>History and optional favourites</strong>
-        <p>The extension sends the domain, day, clue type and local profile code to the app on your PC. A visit alone does not prove registration.</p><a href="edge-privacy-en.html">Extension privacy →</a></div></article>
-      <article><h3>Classic Outlook</h3><div><strong>Local access through the open profile</strong>
-        <p>The app searches messages in selected folders and archives. Outlook handles synchronisation.</p></div></article>
-      <article><h3>Local files</h3><div><strong>No online sign-in</strong>
-        <p>Import email files (EML and MBOX), bookmarks and supported CSV or JSON files. The app looks for registrations, domains and dates. Never select password files.</p></div></article>
+      <article><h3>Outlook.com, Hotmail and Microsoft 365</h3><div><strong>Direct access via Microsoft Graph</strong>
+        <p>Sign in with Microsoft. The scan starts in your inbox. The app reads senders, recipients, dates, subjects and, with the necessary permission, message text. This helps it recognise events such as password changes.</p>
+        <p>For work and school accounts, your organisation decides whether you can grant access.</p></div></article>
+      <article><h3>Gmail</h3><div><strong>Via the Gmail API · Test accounts only</strong>
+        <p>The app uses your Google account ID and email address to tell mailboxes apart. It reads message IDs, labels, dates, senders, recipients and subjects. With broader read access it can also analyse message text to distinguish a registration from a promotion.</p>
+        <p>Google grants access to the mailbox. If you choose only your inbox, the app limits the scan to that folder.</p><a href="privacy-en.html#gmail">Review Google permissions and revoke access →</a></div></article>
+      <article><h3>Classic Outlook for Windows</h3><div><strong>Through your open Outlook profile</strong><p>Choose the folders and archives to search for registrations in older messages. Outlook handles synchronisation with your mail provider.</p></div></article>
+      <article><h3>Local files</h3><div><strong>Import without signing in</strong><p>Import email files (EML and MBOX), bookmarks or supported CSV and JSON files. The app looks for registrations, domains and dates. Avoid files containing passwords.</p></div></article>
+      <article><h3>Microsoft Edge</h3><div><strong>Extension in testing · Not yet publicly available</strong><p>The extension checks the selected profile’s history and, if you choose, favourites. It passes the domain, day, clue type and a local profile ID to the Windows app. A visit alone does not prove you have an account.</p><a href="edge-privacy-en.html">What can the Edge extension read? →</a></div></article>
     </div>
-    <aside><h3>What can my mail provider see?</h3><p>Your mail provider sees your sign-in and requests. CTRL + DEL never sends or changes messages. Your choices and evidence stay encrypted on your PC.</p><a href="privacy-en.html#analyse">Local processing and AI →</a></aside>
+  </section>
+  <section id="kluis" class="split">
+    <div><small>Privacy</small><h2>What stays on your PC?</h2><p>The app never sends your emails, browsing history or account list to BOHA Studio, advertisers or external AI services. We never sell personal data.</p></div>
+    <div>
+      <h3>What can your provider see?</h3><p>Microsoft or Google sees your sign-in and data requests, including optional background checks. The app cannot send, change or delete mail through these read permissions. BOHA Studio receives no scan status updates.</p>
+      <h3>What does the app keep?</h3><p>Suppose you confirmed an account with an online shop in May. The encrypted vault might record the shop, source, date and type of clue. It does not keep the entire email as evidence.</p>
+      <p>The vault also holds access tokens, scan progress, your decisions and local drafts. Optional AI runs on your PC and is off by default.</p>
+      <h3>What if you stop?</h3><p>Disconnecting stops future checks. Delete previous clues by source or clear the entire vault. Original messages stay with your provider. Remove exports and backups separately.</p><a href="privacy-en.html#analyse">More on local AI, storage and deletion →</a>
+    </div>
   </section>
   <section id="lijsten" class="split">
-    <div><small>Reference data</small><h2>Public lists</h2><p>The app compares public information with your services locally. No sign-in is required for these lists.</p></div>
+    <div><small>Reference data</small><h2>Breaches and security</h2><p>The app compares public information with your services locally. No sign-in is required for these lists.</p></div>
     <div>
-      <h3>Have I Been Pwned</h3><p>Manual updates fetch a general breach list without sharing your email or domains. A breach at a service does not confirm personal exposure.</p>
+      <h3>Have I Been Pwned</h3><p>Manual updates fetch a selection of known breaches without sharing your email or domains. A breach at a service does not confirm personal exposure.</p>
       <h3>2FA Directory</h3><p>Shows where you can enable a second sign-in step. Check your account to see if it’s enabled.</p>
       <h3>Passkeys Directory</h3><p>Lists services that support passkeys. The app doesn’t read your own passkeys.</p>
       <a href="privacy-en.html">Attribution and network traffic →</a>
@@ -84,7 +91,7 @@
       <article><h3>Brave</h3><div><strong>Under consideration</strong><p>Test whether the Chrome extension works reliably across several profiles.</p></div></article>
       <article><h3>Mozilla Thunderbird</h3><div><strong>Under consideration</strong><p>Search selected local mail folders without first exporting an archive.</p></div></article>
     </div>
-    <div class="links"><a class="btn" href="roadmap-en.html">Full roadmap →</a><a href="support-en.html#steun">Suggest a source →</a></div>
+    <div class="links"><a class="btn" href="roadmap-en.html">Full roadmap →</a><a href="mailto:dev@boha.be?subject=CTRL%20%2B%20DEL%20-%20Source%20suggestion">Suggest a source →</a></div>
   </section>
 </main>
 <footer><span>BOHA Studio · Belgium</span><a href="terms.html">Terms of use</a><a href="trust.html">Trust centre</a><a href="edge-privacy-en.html">Extension privacy</a><a href="download-en.html#versies">Releases</a><a href="support-en.html#steun">♡ Support CTRL + DEL</a><a href="mailto:dev@boha.be">dev@boha.be</a></footer>
