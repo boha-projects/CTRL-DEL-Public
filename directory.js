@@ -26,8 +26,8 @@
         }
 
         count.textContent = document.documentElement.lang === "en"
-            ? total + " results"
-            : total + " resultaten";
+            ? total + (total === 1 ? " result" : " results")
+            : total + (total === 1 ? " resultaat" : " resultaten");
     }
 
     box.parentElement.hidden = false;
