@@ -8,7 +8,7 @@
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://ctrldel.boha.be/privacy.html">
   <link rel="icon" href="favicon.svg">
-  <link rel="stylesheet" href="site.css?v=3">
+  <link rel="stylesheet" href="site.css?v=4">
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar inhoud</a>
@@ -16,7 +16,8 @@
   <a class="brand" href="./"><img src="CtrlDel.webp" width="44" height="44" alt="">CTRL + DEL</a>
   <nav aria-label="Hoofdnavigatie">
     <a href="./">Overzicht</a>
-    <a href="koppelingen.html">Koppelingen</a>
+    <a href="functies.html">Functies</a>
+    <a href="roadmap.html">Roadmap</a>
     <a href="privacy.html" aria-current="page">Privacy</a>
     <a href="support.html">Hulp</a>
     <a href="download.html">Download</a>
@@ -34,19 +35,21 @@
   </div>
 
   <section class="split"><div><small>Windows-app</small><h2>Van bron tot kluis</h2></div><div>
-    <h3>Ophalen met je toestemming</h3><p>Je kiest welk postvak of browserprofiel je koppelt. De aanbieder van een online postvak verwerkt de aanmelding en de aanvragen om gegevens te lezen. Afhankelijk van je versie en de verleende toegang kan dit ook berichttekst omvatten.</p><p><a href="koppelingen.html">Gegevens per koppeling</a> · <a href="edge-privacy.html">Privacy van de browserextensie</a></p>
-    <h3>Analyse op je computer</h3><p>De app combineert aanwijzingen op je pc. De optionele AI-assistent draait ook lokaal. De app deelt je berichten, browsegeschiedenis, accountlijst en conclusies niet met BOHA Studio, externe AI-diensten of adverteerders. We ontvangen geen scanstatus of gebruiksstatistieken.</p>
+    <h3>Wat leest de app?</h3><p>Je kiest zelf het postvak en het bereik van de analyse. Met jouw leestoestemming leest CTRL + DEL de tekst van de beschikbare berichten, samen met afzender, ontvanger, onderwerp en datum. Zo kan de app bijvoorbeeld een registratie onderscheiden van een aanbieding. De app verstuurt, wijzigt of verwijdert geen e-mail in je postvak.</p>
+    <p>De aanbieder verwerkt je aanmelding en ziet de aanvragen om berichten op te halen. Bij een browsercontrole gebruikt de app domeinen, datums en soorten aanwijzingen. <a href="edge-privacy.html">Lees hoe de browserextensie werkt</a>.</p>
+    <h3 id="analyse">Lokale analyse en AI</h3><p>De app combineert aanwijzingen op je pc. Je kunt een taalmodel downloaden voor de optionele assistent. Het model verwerkt je vragen en de relevante aanwijzingen op je eigen computer. Deze functie staat standaard uit. De app deelt je berichten, browsegeschiedenis, accountlijst en conclusies niet met BOHA Studio, externe AI-diensten of adverteerders. We verkopen geen gegevens aan derden. We ontvangen geen scanstatus of gebruiksstatistieken.</p>
     <h3>Wat blijft bewaard?</h3><p>De versleutelde kluis bevat onder meer aanmeldtokens, de voortgang van controles, afgeleide aanwijzingen, keuzes en lokale concepten. Volledige e-mails worden niet als bewijs opgeslagen. Bescherm je Windows-sessie. Wie je ontgrendelde app kan gebruiken, kan resultaten zien.</p>
     <h3>Wat kun je wissen?</h3><p>Bij ontkoppeling blijven eerdere aanwijzingen bewaard tot je ze wist. Je kunt bewijs per bron of de hele kluis wissen. Dat verandert niets aan de originele gegevens bij de aanbieder. Exports en back-ups blijven apart bestaan. Een leesbare export valt buiten de bescherming van de kluis.</p>
   </div></section>
   <section class="split"><h2>Wanneer is er internetverkeer?</h2><div>
-    <p>Naast het ophalen van brongegevens kan een download van een lokaal model of een update van een algemene lijst verbinding maken met de aanbieder. Die ziet technische gegevens zoals je IP-adres. Je persoonlijke scanresultaten gaan niet mee.</p>
+    <p>Bij de controle op datalekken vergelijkt de app je diensten op je pc met een algemene lijst. De app stuurt je e-mailadres en gevonden domeinen niet mee om die lijst te vernieuwen.</p><p>Naast het ophalen van brongegevens kan een download van een lokaal model of een update van een algemene lijst verbinding maken met de aanbieder. Die ziet technische gegevens zoals je IP-adres. Je persoonlijke scanresultaten gaan niet mee.</p>
     <p>Open je een externe link, dan ziet die website je bezoek. Een concept dat je in je mailapp opent, kan online gesynchroniseerd worden. Jij beslist of je het verstuurt.</p>
+    <p>Voor de incidenten gebruikt de app een gefilterde en vertaalde selectie van <a href="https://haveibeenpwned.com/">Have I Been Pwned</a> onder <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Informatie over extra aanmeldbeveiliging komt uit <a href="https://2fa.directory/">2FA Directory</a> en <a href="https://passkeys.2fa.directory/">Passkeys Directory</a>.</p>
     <p>Het gebruik en de doorgifte van informatie uit Google-API’s door CTRL + DEL vallen onder de <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusief de Limited Use-vereisten.</p>
   </div></section>
   <section class="split"><h2>Website en contact</h2><div><p>Deze website gebruikt geen eigen analysescripts, trackingpixels of marketingcookies. GitHub Pages verwerkt bij een bezoek technische gegevens zoals je IP-adres. Lees de <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacyverklaring van GitHub</a>.</p>
     <p>Mail je BOHA Studio in België, dan ontvangen we je adres en wat je zelf meestuurt. We gebruiken dit om je vraag te behandelen. Voor inzage, correctie of verwijdering van je correspondentie kun je mailen naar <a href="mailto:dev@boha.be?subject=CTRL%20%2B%20DEL%20Privacy">dev@boha.be</a>. Laat persoonlijke scanresultaten weg.</p></div></section>
 </main>
-<footer><span>BOHA Studio · België</span><a href="mailto:dev@boha.be">dev@boha.be</a><a href="privacy.html">Privacy</a><a href="edge-privacy.html">Privacy browserextensie</a><a href="download.html#versies">Versiegeschiedenis</a></footer>
+<footer><span>BOHA Studio · België</span><a href="mailto:dev@boha.be">dev@boha.be</a><a href="privacy.html">Privacy</a><a href="edge-privacy.html">Privacy browserextensie</a><a href="download.html#versies">Versiegeschiedenis</a><a href="support.html#steun">♡ Steun CTRL + DEL</a></footer>
 </body>
 </html>

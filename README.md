@@ -12,6 +12,8 @@ GitHub Pages publiceert de statische bestanden op main. De applicatiecode en tes
 4. Bij een goedgekeurde publieke release wijzig je ook het beschikbaarheidsblok en de introductie op diezelfde pagina. Gebruik uitsluitend een gecontroleerde openbare downloadlink.
 5. Bekijk de wijzigingen, commit naar main en controleer de downloadpagina na de Pages-publicatie.
 
-## Bronnen wijzigen
+## Functies, plannen en steun
 
-Werk [koppelingen.html](koppelingen.html) per bron bij. Controleer tegelijk [privacy.html](privacy.html) en [edge-privacy.html](edge-privacy.html). Bewaar de URL’s voor bestaande winkelvermeldingen. Zet geen testgegevens, logbestanden of sleutels in deze repository.
+Werk de tabel in [functies.html](functies.html) en de prioriteiten in [roadmap.html](roadmap.html) bij zodra een functie van gepland naar getest gaat. De oude URL koppelingen.html verwijst door. Controleer bij elke wijziging in gegevensgebruik [privacy.html](privacy.html) en [edge-privacy.html](edge-privacy.html).
+
+De sectie met id **steun** in [support.html](support.html) is de centrale plek voor donaties. Voeg pas na goedkeuring van de bestemming een gewone externe link toe en vervang de melding over betalingen. Gebruik geen betaalwidget of tracking.
