@@ -304,7 +304,7 @@ table:has(tbody tr:nth-child(10)) tbody tr:nth-child(10) th { --icon: var(--i-ch
         mask: var(--icon) center / contain no-repeat;
     }
 
-    nav {gap: clamp(14px, 1.6vw, 23px)}
+    nav {gap: clamp(14px, 1.4vw, 18px)}
     nav a {display: inline-flex; align-items: center; justify-content: center; min-height: 42px}
     nav a:not(:last-child)::before {color: var(--mint)}
     .hero .btn::before {--size: 1.02em; vertical-align: -.13em}
@@ -349,7 +349,7 @@ table:has(tbody tr:nth-child(10)) tbody tr:nth-child(10) th { --icon: var(--i-ch
         --size: 21px;
     }
 
-    @media (max-width: 1140px)
+    @media (max-width: 1220px)
     {
         header {gap: 12px}
         nav {order: 3; width: 100%; justify-content: space-between; gap: 8px}
@@ -395,7 +395,7 @@ nav a.give::before {color: #ff98b1}
 nav a.give:hover, nav a.give:focus-visible {background: #492736; border-color: #ff98b1; color: white}
 nav a.give + a {margin-inline-start: -8px}
 #steun {scroll-margin-top: 20px}
-@media (max-width: 1140px)
+@media (max-width: 1220px)
 {
     nav a.give + a {margin-inline-start: 0}
 }
