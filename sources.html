@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Email, browser and breach data sources | CTRL + DEL</title>
+  <meta name="description" content="See what CTRL + DEL reads from each mailbox, browser and public directory, which sources are restricted and what’s planned.">
+  <meta name="referrer" content="same-origin">
+  <link rel="canonical" href="https://ctrldel.boha.be/sources.html">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="site.css?v=6">
+<link rel="alternate" hreflang="nl" href="https://ctrldel.boha.be/koppelingen.html">
+  <link rel="alternate" hreflang="en" href="https://ctrldel.boha.be/sources.html">
+  <link rel="alternate" hreflang="x-default" href="https://ctrldel.boha.be/koppelingen.html">
+  <meta property="og:title" content="Email, browser and breach data sources | CTRL + DEL">
+  <meta property="og:description" content="See what CTRL + DEL reads from each mailbox, browser and public directory, which sources are restricted and what’s planned.">
+  <meta property="og:url" content="https://ctrldel.boha.be/sources.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CTRL + DEL">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="nl_BE">
+  <meta property="og:image" content="https://ctrldel.boha.be/CtrlDel.webp">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://ctrldel.boha.be/sources.html", "name": "Email, browser and breach data sources | CTRL + DEL", "description": "See what CTRL + DEL reads from each mailbox, browser and public directory, which sources are restricted and what’s planned.", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "url": "https://ctrldel.boha.be/", "name": "CTRL + DEL", "publisher": {"@type": "Organization", "name": "BOHA Studio"}}}</script>
+  <script src="language.js?v=1"></script></head>
+<body>
+<a class="skip" href="#inhoud">Skip to content</a>
+<header>
+  <a class="brand" href="en.html"><img src="CtrlDel.webp" width="44" height="44" alt="">CTRL + DEL</a>
+  <nav aria-label="Main navigation">
+    <a href="en.html">Home</a>
+    <a href="features.html" aria-current="true">Features</a>
+    <a href="roadmap-en.html">Roadmap</a>
+    <a href="privacy-en.html">Privacy</a>
+    <a href="support-en.html">Help</a>
+    <a href="download-en.html">Download</a>
+  </nav>
+<div class="langs" role="group" aria-label="Language"><a lang="nl" hreflang="nl" href="koppelingen.html" aria-label="Nederlands">NL</a><a lang="en" hreflang="en" href="sources.html" aria-label="English" aria-current="true">EN</a></div></header>
+<main id="inhoud">
+  <div class="hero">
+    <div>
+      <small>Features / Sources and services</small>
+      <h1>What does the app read<br><span>and where?</span></h1>
+      <p>Choose which sources CTRL + DEL can access. It analyses data on your PC. None of the services below receives a copy of your digital footprint.</p>
+      <div class="links"><a href="#nu">Beta sources ↓</a><a href="#lijsten">Public lists ↓</a><a href="#later">Our plans ↓</a></div>
+    </div>
+  </div>
+  <section id="nu">
+    <small>Windows beta</small>
+    <h2>Your own sources</h2>
+    <p>The public Windows beta starts with the inbox for online mail. Gmail requires tester access. The Edge extension is awaiting public distribution.</p>
+    <div class="sources">
+      <article><h3>Microsoft</h3><div><strong>Outlook.com, Hotmail and Microsoft 365</strong>
+        <p>With read access, the app examines sender, recipient, date, subject and message text within the selected scope. An old confirmation can reveal an account.</p>
+        <p>We’re testing personal mailboxes first. At work or school, your organisation decides whether you can grant access.</p></div></article>
+      <article><h3>Google</h3><div><strong>Gmail · Approved test accounts only</strong>
+        <p>The app reads message text, subjects, senders, recipients, dates and labels. It can distinguish a guest order from a registration. You may need to reconnect.</p></div></article>
+      <article><h3>Microsoft Edge</h3><div><strong>History and optional favourites</strong>
+        <p>The extension recognises domains in your selected profile. It passes the domain, calendar day, clue type and local profile ID to the app on the same PC. A visit alone doesn’t prove you have an account.</p><a href="edge-privacy-en.html">Extension privacy →</a></div></article>
+      <article><h3>Classic Outlook</h3><div><strong>Local access through the open profile</strong>
+        <p>Choose folders or attached archives. The app searches messages for clues. Outlook manages mailbox synchronisation.</p></div></article>
+      <article><h3>Local files</h3><div><strong>No online sign-in</strong>
+        <p>Import email files (EML and MBOX), bookmarks and supported CSV or JSON files. The app looks for registrations, domains and dates. Never select password files.</p></div></article>
+    </div>
+    <aside><h3>What can my mail provider see?</h3><p>Your provider sees sign-ins and message requests. The app reads available text within your permission. It doesn’t send or modify messages. Evidence and decisions stay in your encrypted local vault. BOHA Studio never sells your data.</p><a href="privacy-en.html#analyse">Local processing and AI →</a></aside>
+  </section>
+  <section id="lijsten" class="split">
+    <div><small>Reference data</small><h2>Public lists</h2><p>The app compares public information with your services locally. No sign-in is required for these lists.</p></div>
+    <div>
+      <h3>Have I Been Pwned</h3><p>The app uses a selection of known breaches. A manual update fetches the general list without including your email address or discovered domains. A listed incident doesn’t establish personal exposure.</p>
+      <h3>2FA Directory</h3><p>Shows where you can enable a second sign-in step. Check your account to see if it’s enabled.</p>
+      <h3>Passkeys Directory</h3><p>Lists services that support passkeys. The app doesn’t read your own passkeys.</p>
+      <a href="privacy-en.html">Attribution and network traffic →</a>
+    </div>
+  </section>
+  <section id="later">
+    <small>Roadmap</small><h2>Which services are next?</h2>
+    <p>These plans have no fixed release dates. Product names don’t imply a commercial partnership.</p>
+    <div class="sources">
+      <article><h3>Google Chrome</h3><div><strong>Planned</strong><p>Analyse history and optional bookmarks per profile through an extension connected to the Windows app.</p></div></article>
+      <article><h3>Mozilla Firefox</h3><div><strong>Planned</strong><p>Compare visited domains and bookmarks with mailbox clues locally.</p></div></article>
+      <article><h3>Brave</h3><div><strong>Under consideration</strong><p>Test whether the Chrome extension works reliably across several profiles.</p></div></article>
+      <article><h3>Mozilla Thunderbird</h3><div><strong>Under consideration</strong><p>Search selected local mail folders without first exporting an archive.</p></div></article>
+    </div>
+    <div class="links"><a class="btn" href="roadmap-en.html">Full roadmap →</a><a href="support-en.html#steun">Suggest a source →</a></div>
+  </section>
+</main>
+<footer><span>BOHA Studio · Belgium</span><a href="mailto:dev@boha.be">dev@boha.be</a><a href="privacy-en.html">Privacy</a><a href="edge-privacy-en.html">Extension privacy</a><a href="download-en.html#versies">Release history</a><a href="support-en.html#steun">♡ Support CTRL + DEL</a></footer>
+</body>
+</html>

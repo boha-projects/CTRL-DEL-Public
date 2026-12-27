@@ -1,19 +1,34 @@
-# CTRL + DEL · Publieke informatiesite
+# CTRL + DEL · Windows x64
 
-[Website](https://ctrldel.boha.be/) · [Koppelingen](https://ctrldel.boha.be/koppelingen.html) · [Download en versies](https://ctrldel.boha.be/download.html)
+[Nederlands](https://ctrldel.boha.be/?lang=nl) · [English](https://ctrldel.boha.be/en.html) · [Download & SHA-256](https://ctrldel.boha.be/download.html) · [Releases](https://github.com/boha-projects/CTRL-DEL-Public/releases)
 
-GitHub Pages publiceert de statische bestanden op main. De applicatiecode en testpakketten blijven privé.
+This repository serves the bilingual GitHub Pages site and public Windows release assets. The Windows application source is private.
 
-## Versie toevoegen
+## Publiceren
 
-1. Open [download.html](download.html) in GitHub en klik op het potlood.
-2. Zoek naar de regel met de eerste versie binnen de timeline. Kopieer het volledige article boven die regel.
-3. Pas de teststatus, het versienummer en de korte samenvatting aan. Zet de nieuwste versie bovenaan.
-4. Bij een goedgekeurde publieke release wijzig je ook het beschikbaarheidsblok en de introductie op diezelfde pagina. Gebruik uitsluitend een gecontroleerde openbare downloadlink.
-5. Bekijk de wijzigingen, commit naar main en controleer de downloadpagina na de Pages-publicatie.
+- Werk de Nederlandse en Engelse pagina samen bij. Behoud de ankers voor de taalwissel. Nieuwe pagina’s krijgen een eigen canonical, wederkerige NL/EN-links, x-default en een plek in [sitemap.xml](sitemap.xml).
+- Publiceer uitsluitend goedgekeurde installers via Releases. Controleer bestandsnaam, omvang, handtekeningstatus, vereisten en SHA-256 tegen het bestand op GitHub.
+- Werk [download.html](download.html) en [download-en.html](download-en.html) samen bij. Pas ook de JSON-LD, de links naar de versie en het controlebestand aan. Voeg bovenaan de tijdlijn een artikel toe met de wijzigingen. Gebruik een vaste versie zodat de getoonde hash bij de download blijft horen.
+- Controleer de downloads, beperkingen bij de bronnen en de privacyteksten na publicatie. Bewaar geen toegangssleutels in deze publieke repository.
 
-## Functies, plannen en steun
+## Metingen
 
-Werk de tabel in [functies.html](functies.html) en de prioriteiten in [roadmap.html](roadmap.html) bij zodra een functie van gepland naar getest gaat. De oude URL koppelingen.html verwijst door. Controleer bij elke wijziging in gegevensgebruik [privacy.html](privacy.html) en [edge-privacy.html](edge-privacy.html).
+Bekijk de teller per GitHub-release in PowerShell. Dit telt bestandsdownloads, geen unieke bezoekers, installaties of appgebruik. Alleen de beheerder die deze opdracht uitvoert maakt hier een API-verbinding.
 
-De sectie met id **steun** in [support.html](support.html) is de centrale plek voor donaties. Voeg pas na goedkeuring van de bestemming een gewone externe link toe en vervang de melding over betalingen. Gebruik geen betaalwidget of tracking.
+```powershell
+$releases = Invoke-RestMethod 'https://api.github.com/repos/boha-projects/CTRL-DEL-Public/releases?per_page=100'
+foreach ($release in $releases)
+{
+    foreach ($asset in $release.assets)
+    {
+        if ($asset.name -eq 'CTRL-DEL-Setup.exe')
+        {
+            [PSCustomObject]@{ Version = $release.tag_name; Downloads = $asset.download_count }
+        }
+    }
+}
+```
+
+[Google Search Console](https://search.google.com/search-console) · [Bing Webmaster Tools](https://www.bing.com/webmasters/) · [Sitemap](https://ctrldel.boha.be/sitemap.xml)
+
+Gebruik voor de verificatie alleen de website https://ctrldel.boha.be/ en het bijbehorende beheerdersaccount. Externe bezoekersmeting staat uit.
