@@ -1,1 +1,37 @@
 *{box-sizing:border-box}body{background:#10141a;color:#f6faf8;font:17px/1.6 "Segoe UI",system-ui,sans-serif;max-width:1160px;padding:0 5%;margin:auto}a,span,small,em{color:#7ef4ca}a{text-underline-offset:4px}a:hover{color:white}header,nav,.brand,.hero,.grid{display:flex;align-items:center;gap:24px}header,.hero{justify-content:space-between}header{padding:22px 0;flex-wrap:wrap}nav{flex-wrap:wrap;gap:10px 24px}nav a,.brand{text-decoration:none;color:#c0cbcf;font-size:15px}nav [aria-current]{color:#7ef4ca}.brand{font-weight:800;font-size:21px;gap:12px;color:white}.hero,section,footer{padding:54px 0;border-top:1px solid #2e373e}.hero{padding:72px 0}.hero img{width:32%;height:auto;filter:drop-shadow(0 22px 32px #0005)}h1,h2,h3{line-height:1.13;letter-spacing:-.04em;margin:16px 0}h1{font-size:clamp(35px,4.4vw,60px)}h2{font-size:32px;margin:0 0 24px}h3{font-size:21px}p,footer{color:#bec9d0;max-width:75ch}.hero p{max-width:51ch;font-size:19px}small,em{font:700 13px/1.5 monospace;letter-spacing:.1em}.notice{font-size:15px;border-left:3px solid #7ef4ca;padding-left:16px;margin-top:30px}.grid{align-items:stretch}article{flex:1;background:#1a2028;border-radius:16px;padding:23px}article p{font-size:16px;margin:0}details{border-bottom:1px solid #303842;padding:18px 0}summary{cursor:pointer;font-weight:600}.btn{display:inline-block;background:#7ef4ca;color:#10141a;text-decoration:none;padding:10px 18px;font-weight:bold;border-radius:8px}.btn:hover{background:white;color:#10141a}footer{max-width:none;font-size:14px}@media(max-width:760px){.hero,.grid{flex-direction:column}.hero{align-items:start;padding:36px 0}.hero img{display:none}.grid{gap:12px}nav{gap:8px 14px}nav a{font-size:14px}section{padding:36px 0}}
+
+/* Laat de afdruk achter de toetsen doorlopen, met een rustige leeszone links. */
+.hero {
+  isolation: isolate;
+  position: relative;
+  padding-inline: clamp(24px, 4vw, 56px);
+  border: 1px solid #26403e;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #071219;
+  margin-bottom: 32px;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #071219 0%, #071219f5 38%, #07121926 78%),
+    url("fingerprint.webp") right center / cover no-repeat;
+  opacity: .76;
+}
+.hero > div { max-width: 60%; }
+.hero img { flex: 0 0 32%; }
+.hero p { color: #d3dee2; }
+@media (max-width: 760px) {
+  .hero { padding: 28px 22px 110px; border-radius: 18px; }
+  .hero > div { max-width: 100%; }
+  .hero::before {
+    background: linear-gradient(180deg, #071219 0%, #071219ec 65%, transparent),
+      url("fingerprint.webp") right bottom / auto 58% no-repeat;
+  }
+  .hero p { font-size: 17px; }
+  .hero h1 { font-size: clamp(26px, 6.9vw, 40px); }
+  .hero img { display: block; position: absolute; width: 84px; right: 24px; bottom: 14px; }
+}
