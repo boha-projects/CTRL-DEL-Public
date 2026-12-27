@@ -46,9 +46,14 @@
       <h1>CTRL + DEL <span>for Windows</span></h1>
       <p>Free public beta · 0.3.9-beta.12.0 · 107.3 MiB. Requires Windows 10 build 19041 or later, or Windows 11 (x64).</p>
       
-    <p class="warning"><strong>This beta is unsigned.</strong> Installation, upgrades, recovery and privacy on Windows still need further testing. Use an empty, isolated test environment with fictitious data. Do not upgrade an installation containing personal data. Stop if Windows displays a security warning.</p><div class="links"><a class="btn" href="https://github.com/boha-projects/CTRL-DEL-Public/releases/download/v0.3.9-beta.12.0/CTRL-DEL-Setup.exe">Download for Windows ↓</a><a href="#versies">What’s new?</a></div></div>
+    <p class="warning">This is a public beta. The installer is not yet digitally signed.</p><div class="links"><a class="btn" href="https://github.com/boha-projects/CTRL-DEL-Public/releases/download/v0.3.9-beta.12.0/CTRL-DEL-Setup.exe">Download for Windows ↓</a><a href="#versies">What’s new?</a></div></div>
     
   </div>
+
+  <details id="limitations">
+    <summary>Known limitations</summary>
+    <div><p>Installation, upgrades, recovery and privacy on Windows still need further testing. Use an empty, isolated test environment with fictitious data. Do not upgrade an installation containing personal data. Stop if Windows displays a security warning.</p></div>
+  </details>
 
   <details id="sha256"><summary>How do I verify the file? (SHA-256)</summary><div><p>Open PowerShell in the download folder. Compare the output of this command with the value below.</p><code>Get-FileHash -Algorithm SHA256 -LiteralPath .\CTRL-DEL-Setup.exe</code><code>52FB8BAA5BFE5A4E6AE80131EA60DD082C4368B4016B47DCA8EC0D9313CF858A</code><p>Verify the SHA-256 first. Stop if it differs or if Windows displays a warning or blocks installation. Run <code>CTRL-DEL-Setup.exe</code> only in the test environment, then open CTRL + DEL from Start.</p><a href="https://github.com/boha-projects/CTRL-DEL-Public/releases/download/v0.3.9-beta.12.0/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="https://github.com/boha-projects/CTRL-DEL-Public/releases/tag/v0.3.9-beta.12.0">Release on GitHub ↗</a></div></details>
   
