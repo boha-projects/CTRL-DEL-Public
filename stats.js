@@ -45,8 +45,8 @@
     title.textContent = en ? "Allow website statistics?" : "Websitestatistieken toestaan?";
     const explanation = document.createElement("p");
     explanation.textContent = en
-        ? "With your permission, Google Analytics uses cookies to count page views and Windows download clicks. No ads or app data. "
-        : "Met je toestemming meet Google Analytics via cookies paginabezoeken en klikken op de Windows-download. Geen reclame of appgegevens. ";
+        ? "Google Analytics uses cookies to count page views and download clicks. "
+        : "Google Analytics gebruikt cookies om paginaweergaven en downloadklikken te tellen. ";
     const privacy = document.createElement("a");
     privacy.href = (en ? "privacy-en.html" : "privacy.html") + "#webstats";
     privacy.textContent = en ? "Details" : "Meer uitleg";
