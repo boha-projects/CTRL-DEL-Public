@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+<title>CTRL + DEL</title>
+<g transform="rotate(9 19 19)">
+<rect x="3" y="3" width="33" height="33" rx="8" fill="#11161d" stroke="#99a2ae" stroke-width="1.5"/>
+<rect x="4" y="4" width="30" height="26" rx="6" fill="#363b46"/>
+</g>
+<g transform="rotate(-12 44 44)">
+<rect x="28" y="29" width="33" height="32" rx="7" fill="#006449"/>
+<rect x="29" y="28" width="31" height="27" rx="6" fill="#71f6c6"/>
+</g>
+<path d="M27 18h10v9h9v10h-9v9H27v-9h-9V27h9Z" stroke-linejoin="round" stroke="#062723" stroke-width="5" paint-order="stroke" fill="#04f2a4"/>
+</svg>
