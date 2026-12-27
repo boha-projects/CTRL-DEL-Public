@@ -27,7 +27,8 @@
     const preferred = languages.map(code => code.toLowerCase().split("-")[0])
         .find(code => code === "nl" || code === "en") || "en";
 
-    if (current === "nl" && !sameSite && explicit !== current && (stored || preferred) === "en")
+    // Only the general entry point selects a language. Respect specific page links.
+    if (location.pathname === "/" && !location.hash && current === "nl" && !sameSite && explicit !== current && (stored || preferred) === "en")
     {
         const target = new URL(document.querySelector('link[hreflang="en"]').href);
         target.search = location.search;
