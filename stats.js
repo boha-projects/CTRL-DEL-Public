@@ -22,8 +22,11 @@
         return;
     }
 
-    const consent = saved?.until > Date.now() ? saved.allow : undefined;
-    const restricted = navigator.globalPrivacyControl === true || navigator.doNotTrack === "1";
+    const signal = (navigator.globalPrivacyControl === true ? 1 : 0) |
+        (navigator.doNotTrack === "1" ? 2 : 0);
+    const valid = saved?.until > Date.now();
+    const allowed = valid && saved.allow === true && (saved.signal ?? 0) === signal;
+    const decided = allowed || (valid && saved.allow === false);
     const settings = document.createElement("button");
     settings.type = "button";
     settings.className = "stats-settings";
@@ -34,7 +37,7 @@
     panel.className = "stats";
     panel.id = "site-stats";
     panel.setAttribute("aria-labelledby", "stats-title");
-    panel.hidden = consent !== undefined || restricted;
+    panel.hidden = decided;
     settings.setAttribute("aria-controls", panel.id);
 
     const title = document.createElement("strong");
@@ -49,10 +52,12 @@
     privacy.textContent = en ? "Details" : "Meer uitleg";
     explanation.append(privacy);
     const status = document.createElement("p");
-    status.textContent = restricted
-        ? (en ? "Off by browser request." : "Uit op verzoek van je browser.")
-        : consent === true ? (en ? "Currently on" : "Momenteel aan") : (en ? "Currently off" : "Momenteel uit");
-    status.hidden = !panel.hidden;
+    status.textContent = allowed
+            ? (en ? "Allowed on this site." : "Toegestaan op deze site.")
+            : signal
+                ? (en ? "Off by default. You can allow statistics for this site only." : "Standaard uit. Je kunt statistieken voor deze site toestaan.")
+                : (en ? "Currently off" : "Momenteel uit");
+    status.hidden = !decided && !signal;
     panel.append(title, explanation, status);
     settings.onclick = () =>
     {
@@ -79,7 +84,7 @@
 
         try
         {
-            localStorage.setItem(key, JSON.stringify({allow, until: Date.now() + 90 * 86400000}));
+            localStorage.setItem(key, JSON.stringify({allow, signal, until: Date.now() + 90 * 86400000}));
         }
         catch
         {
@@ -87,13 +92,13 @@
             return;
         }
         panel.hidden = true;
-        if (allow || consent === true)
+        if (allow || allowed)
         {
             location.reload();
         }
     }
 
-    for (const allow of restricted ? [false] : [false, true])
+    for (const allow of [false, true])
     {
         const button = document.createElement("button");
         button.type = "button";
@@ -111,9 +116,20 @@
         }
     });
 
-    if (consent !== true || restricted)
+    if (!allowed)
     {
-        if (saved?.allow === true) clearCookies();
+        if (saved?.allow === true)
+        {
+            clearCookies();
+            try
+            {
+                localStorage.removeItem(key);
+            }
+            catch
+            {
+                // Storage may be read-only.
+            }
+        }
         return;
     }
 

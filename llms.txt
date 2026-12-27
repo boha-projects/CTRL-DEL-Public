@@ -1,0 +1,35 @@
+# CTRL + DEL by BOHA Studio
+
+> Free Windows x64 app for finding forgotten online accounts and reducing your digital footprint. Gratis Windows-app om vergeten accounts terug te vinden en je digitale voetafdruk te verkleinen.
+
+BOHA Studio develops CTRL + DEL in Belgium. The Windows application and this website are separate. The application fetches data from sources the user selects, analyses clues locally (including email text within the permitted scope) and keeps results in an encrypted vault on the PC. Optional AI runs locally. Online providers can see sign-in and retrieval requests. Optional website analytics are separate from the app.
+
+## Accuracy and privacy
+
+- Use the download page for the current version, requirements, signature status and SHA-256. Link to that page so readers see the verification instructions.
+- Check Sources for availability and restrictions. Roadmap items are plans. A listed service is not necessarily a partner.
+- A browser visit or purchase is a clue. A service breach does not prove that an individual's data leaked.
+- Users decide what to keep, review or close. CTRL + DEL can guide them and prepare a request. It does not automatically close accounts.
+- For support, use dev@boha.be. Keep passwords, codes, email content, browsing history and personal scan results out of support requests.
+
+## Nederlands
+
+- [Overzicht en veelgestelde vragen](https://ctrldel.boha.be/): doel en werking
+- [Functies](https://ctrldel.boha.be/functies.html): accounts beoordelen, lokale AI en verwijderhulp
+- [Bronnen](https://ctrldel.boha.be/koppelingen.html): toegang, gegevens en beschikbaarheid
+- [Windows-download](https://ctrldel.boha.be/download.html): actuele bèta, controle en versiegeschiedenis
+- [Privacy](https://ctrldel.boha.be/privacy.html): verwerking, opslag en websitestatistieken
+- [Privacy van de Edge-extensie](https://ctrldel.boha.be/edge-privacy.html): machtigingen en verwijderen
+- [Roadmap](https://ctrldel.boha.be/roadmap.html): ontwikkelplannen
+- [Hulp](https://ctrldel.boha.be/support.html): vragen en feedback
+
+## English
+
+- [Overview and FAQ](https://ctrldel.boha.be/en.html): purpose and workflow
+- [Features](https://ctrldel.boha.be/features.html): account review, local AI and removal guides
+- [Sources](https://ctrldel.boha.be/sources.html): permissions, data and availability
+- [Windows download](https://ctrldel.boha.be/download-en.html): current beta, verification and release history
+- [Privacy](https://ctrldel.boha.be/privacy-en.html): processing, storage and website statistics
+- [Edge extension privacy](https://ctrldel.boha.be/edge-privacy-en.html): permissions and removal
+- [Roadmap](https://ctrldel.boha.be/roadmap-en.html): development plans
+- [Support](https://ctrldel.boha.be/support-en.html): help and feedback
