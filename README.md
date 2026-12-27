@@ -1,9 +1,17 @@
-# CTRL + DEL
+# CTRL + DEL · Publieke informatiesite
 
-Vind oude accounts en verklein stap voor stap je digitale voetafdruk. CTRL + DEL is een gratis Windows-app in ontwikkeling bij BOHA Studio, België.
+[Website](https://ctrldel.boha.be/) · [Koppelingen](https://ctrldel.boha.be/koppelingen.html) · [Download en versies](https://ctrldel.boha.be/download.html)
 
-Deze repository bevat de publieke informatiepagina’s. Er is nog geen publieke download.
+GitHub Pages publiceert de statische bestanden op main. De applicatiecode en testpakketten blijven privé.
 
-[Start](https://ctrldel.boha.be/) · [Privacy](https://ctrldel.boha.be/privacy.html) · [Microsoft Edge](https://ctrldel.boha.be/edge-privacy.html) · [Hulp](https://ctrldel.boha.be/support.html)
+## Versie toevoegen
 
-Contact via dev@boha.be. Deel geen persoonlijke scanresultaten of accountgegevens.
+1. Open [download.html](download.html) in GitHub en klik op het potlood.
+2. Zoek naar de regel met de eerste versie binnen de timeline. Kopieer het volledige article boven die regel.
+3. Pas de teststatus, het versienummer en de korte samenvatting aan. Zet de nieuwste versie bovenaan.
+4. Bij een goedgekeurde publieke release wijzig je ook het beschikbaarheidsblok en de introductie op diezelfde pagina. Gebruik uitsluitend een gecontroleerde openbare downloadlink.
+5. Bekijk de wijzigingen, commit naar main en controleer de downloadpagina na de Pages-publicatie.
+
+## Bronnen wijzigen
+
+Werk [koppelingen.html](koppelingen.html) per bron bij. Controleer tegelijk [privacy.html](privacy.html) en [edge-privacy.html](edge-privacy.html). Bewaar de URL’s voor bestaande winkelvermeldingen. Zet geen testgegevens, logbestanden of sleutels in deze repository.
